@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Make Page Copyable",
+  "version": "1.0",
+  "description": "Popup with two buttons: Make copyable now (enables text selection/copy) and Reload (reload active tab).",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Make Page Copyable"
+  }
+}
